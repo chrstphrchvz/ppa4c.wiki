@@ -45,7 +45,7 @@ Composing the content for PPA4C was done using plain-text editors (e.g. Notepad)
 
 The source code for PPA4C can be obtained online from the Github repository at, then choosing "Download ZIP" from "Clone or Download". The root folder should be copied to hard disk or other media prior to modification and compilation. Alternatively, developers familiar with the git tool can clone the repository.
 
-## Compiling PPA4C from Eclipse
+### Compiling PPA4C from Eclipse
 
 With the root folder available, PPA4C can be imported and compiled from Eclipse JDT. By creating a new Java project (File > New Java Project) and then specifying the root folder as the project location, Eclipse will automatically find and configure the src folder.
 
@@ -200,7 +200,7 @@ Each exercise has the following items:
 
 Each exercise is instantiated for use by `FormGeneratedContentPanel`, which generates a JPanel and components used in `ExercisePanel` under the Practice tab's "Your work" section.
 
-## FormGeneratedContentPanel (FGCP)
+### FormGeneratedContentPanel (FGCP)
 
 The `FormGeneratedContentPanel` class (a.k.a. FGCP), declared as a subclass of JPanel, renders the C form for each exercise by converting the `Object[][] lineArray` of an exercise into a JPanel containing JLabels for static text `Strings` and a `JComboBox<String>` for each `Choice[]`. The resulting JPanel is then displayed by `ExercisePanel`. FGCP also handles the grading of the form.
 
@@ -225,7 +225,7 @@ FGCP grades the form by comparing the selected item (a `String`) for every `JCom
 
 This section describes how to modify the existing PPA4C product, specifically by adding an exercise, and briefly discusses the ideas the authors have left for future development.
 
-## Creating an exercise
+### Creating an exercise
 
 Content for an exercise can be easily added to PPA4C. The description and feedback are composed using an HTML editor, or possibly a word processor with HTML exporting. An exercise class is then added to the program to define the C form for the exercise and integrate the resources for the description, pseudocode, and feedback.
 
