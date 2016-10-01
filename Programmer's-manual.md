@@ -173,7 +173,7 @@ A local `Topic` class was created to contain the human-readable `nodeString` for
 
 ### Exercise panel
 
-The exercise panel uses a JTabbedPane to separate the description area from the practice area. The practice area uses a JSplitPane to separate the pseudocode and the C form, and contains a JButton in the lower right-hand corner to allow the user to check their work. The description and pseudocode are rendered from files using JEditorPane nested inside JScrollPane.
+The exercise panel uses a JTabbedPane to separate the description area from the practice area. The practice area uses a JSplitPane to separate the pseudocode and the C form, and contains a JButton in the lower right-hand corner to allow the user to check their work. The description and pseudocode are rendered from files using JEditorPane and JTextArea respectively, nested inside JScrollPane.
 
 The exercise panel contains an event listener that is responsible for listening for the user pressing the Check Work button. When this occurs, the C form is graded (through FGCP) and the appropriate feedback dialog is presented.
 
@@ -194,7 +194,7 @@ Each exercise has the following items:
   - `Choice[]` elements are used to represent the user-selectable items in the form in a multiple-choice format. Each `Choice` is created using the `Choice(String choiceString, boolean choiceIsCorrect)` constructor, where the text for each distractor is `choiceString` and its truth value is `choiceIsCorrect`. For proper program operation, **only one distractor per `Choice[]` can be true**; there is currently no mechanism that checks if this condition is neglected (i.e. the program's behavior is undefined for cases where multiple Choice elements are correct). Each `Choice[]` is rendered using `JComboBox<String>`, which also supports HTML formatting, so the `<html>` and `<code>` tags are used in each choiceString as well.
   - Note that in the HTML formatted strings, some characters must be escaped using the HTML escape entities, e.g. `&lt;` for `<`, and `&#09;` for `\t`, and not the usual string escape sequences, in order to be rendered by the Swing component.
 - `String descriptionPath`: the relative path to the .html file for the exercise description, which will be rendered using JEditorPane.
-- `String pseudocodePath`: the relative path to the .txt file for the exercise pseudocode, which will be rendered using JEditorPane.
+- `String pseudocodePath`: the relative path to the .txt file for the exercise pseudocode, which will be rendered using JTextArea.
 - `String goodFeedbackPath`, badFeedbackPath: the relative paths to the .html files for the exercise feedback when the user's work is correct (good) and incorrect (bad), which are rendered using JLabel inside `JOptionPane.showMessageDialog`.
 - There is also a String topic for each exercise, but it is not recorded in the class for the individual exercise; rather, it is recorded in the `topicNodeString` in the `TopicBrowserPanel` class.
 
