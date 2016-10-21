@@ -51,9 +51,43 @@ With the root folder available, PPA4C can be imported and compiled from Eclipse 
 
 Running and debugging PPA4C is done by selecting the control/PPA4C.java class and choosing Run > Run or Run > Debug; this compiles PPA4C to a "bin" folder inside the project directory with the resources and bytecode, and then opens an instance of PPA4C.
 
-To generate a .jar file in order to run PPA4C on any supported Java platform, Eclipse JDT offers a wizard under File > Export > Java > Runnable JAR file; using the default options will create a jar inside the project directory.
+### Generating runnable .jar and Windows executable .exe files
 
-To generate a .exe file for use on Windows, the Launch4j Executable Wrapper can generate an .exe. This can be done without embedding the JRE for compactness; users will have to install JRE on their computers.
+For generating new .jar and .exe files, the convention for the filenames is `ppa4c-yyyymmdd-r#` followed by the extension, where `yyyymmdd` is the date of the version (e.g. `20161020`) and `r#` is incremented for new versions (e.g. `r3`). This convention is borrowed from other projects such as DrJava.
+
+To generate a .jar file in order to run PPA4C on any supported Java platform, Eclipse JDT offers a wizard under File > Export > Java > Runnable JAR file; using the default options will create a jar inside the project directory. To prevent errors during this process, use Project > Clean… to clean the PPA4C project build directories so that PPA4C is recompiled from scratch when generating the .jar. 
+
+To generate a .exe file for use on Windows, the [Launch4j Executable Wrapper](http://launch4j.sourceforge.net/) is used to generate an .exe from the .jar file generated in Eclipse. This can be done without embedding the JRE for compactness; users will have to install JRE on their computers.
+
+An XML configuration file `launch4j_config.xml` is included to generate the .exe automatically. Updates to PPA4C can specify new `jar` and `outfile` versions:  
+```xml
+<launch4jConfig>
+  <headerType>gui</headerType>
+  <outfile>ppa4c-20161020-r3.exe</outfile>
+  <jar>ppa4c-20161020-r3.jar</jar>
+  <jre>
+    <minVersion>1.8.0</minVersion>
+  </jre>
+</launch4jConfig>
+```
+
+Then the appropriate command for running Launch4j is used.  
+On Windows:  
+```
+C:> C:\Users\me\Downloads\launch4j\launch4j.exe C:\Users\me\Documents\GitHub\ppa4c\launch4j_config.xml
+```
+On Mac/Linux:  
+```
+$ ~/Downloads/launch4j/launch4j ~/git/ppa4c/launch4j_config.xml 
+```
+
+The output of Launch4j should be similar to the following:  
+```
+launch4j: Compiling resources
+launch4j: Linking
+launch4j: Wrapping
+launch4j: Successfully created ppa4c-20161020-r3.exe
+```
 
 # Requirements
 
