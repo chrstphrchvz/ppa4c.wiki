@@ -121,6 +121,7 @@ This section discusses the architecture and user interface of PPA4C. While the g
 
 PPA4C is a monolithic application in the sense that there are no independent, communicating subsystems defined as part of it; however, there are some nested dependencies between classes to be able to generalize some of the functionality. The flow diagram below is a representation of the functional dependency between classes during program operation with respect to the actions from the user. (Note that many actions are handled by the toolkit rather than by the system, e.g. tabbed pane navigation.)
 
+![Architecture flow diagram](pm-media/architecture.png)
 
 The control class acts as the entry point for the program and is responsible for creating and displaying the main window. All other "control code" within the main window and its child panels is delegated to the main window class and children classes, and so on.
 
@@ -140,15 +141,21 @@ The user interface was designed to incorporate familiar components and provides 
 
 The user experience is outlined in the flow diagram below; this shows the high-level actions the user can take in the program and in what order they occur.
 
+![UX flow diagram](pm-media/ux.png)
+
 When opened, the PPA4C main window is divided into the topics browser on the left, and the title panel on the right. The title panel shows the full name of the program and an appealing illustration.
 
 Main window at title screen
 
+![title screen](pm-media/title.png)
 
 Main window with exercise
 
+![exercise](pm-media/exercise.png)
 
 Topics browser
+
+![topics](pm-media/topics.png)
 
 The purpose of the topic list is to provide the user an at-a-glance view of available topics and exercises, and allow them to choose an exercise quickly and efficiently.
 
@@ -161,6 +168,7 @@ Exercise panel
 
 The description shows a text area for displaying the background and reference information from a single HTML file. C code and example output should be formatted as fixed width (using an appropriate font, e.g. Consolas), and to help distinguish this from other portions of the description screen allows the description text area to be scrolled if it does not fit in the size of the window.
 
+![description](pm-media/description.png)
 
 - Practice
 
@@ -168,6 +176,7 @@ The pseudocode is the prewritten example "algorithm" that then needs to be trans
 
 The practice form is where the user is entering their work. The form resembles a typed C source file, although incomplete; one or more areas are replaced by combo boxes for the user to select from two or more distractors that complete the source file. These distractors may be selected by similarity, e.g. `int` vs `int[]` in an array exercise, or `printf()` vs `scanf()` for an I/O exercise.
 
+![practice](pm-media/practice.png)
 
 Feedback
 
@@ -179,8 +188,11 @@ The feedback dialog is dismissed either by the OK button or by clicking on the '
 
 - "bad"
 
+![bad feedback](pm-media/bad.png)
 
 - "good"
+
+![good feedback](pm-media/good.png)
 
 
 # Source code
