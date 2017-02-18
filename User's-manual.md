@@ -1,5 +1,5 @@
   ----------------------------------------------------------------------------------- -----------------------------
-  ![](um-media/image1.tiff){width="2.5267268153980753in" height="4.439583333333333in"}   Pseudocode
+  ![](um-media/image1.tiff)   Pseudocode
                                                                                       
                                                                                       Programming
                                                                                       
@@ -8,18 +8,6 @@
                                                                                       *for* **C**
                                                                                       
                                                                                       User's Manual
-                                                                                      
-                                                                                      Oscar Castro
-                                                                                      
-                                                                                      Christopher Chavez
-                                                                                      
-                                                                                      Paige Guajardo
-                                                                                      
-                                                                                      Brandon Leonard
-                                                                                      
-                                                                                      Josiah Mosquera
-                                                                                      
-                                                                                      Mara Rivera
                                                                                       
                                                                                       CS3340 Software Engineering
                                                                                       
@@ -236,7 +224,7 @@ Note: on recent versions of OS X, a message stating that **“PPA4C.jar”
 can’t be opened because it is from an unidentified developer** might
 appear:
 
-![](um-media/image2.png){width="5.54166447944007in" height="3.40625in"}
+![](um-media/image2.png)
 
 To proceed with launching, right-click or control-click on PPA4C.jar and
 click Open. Click OK on the dialog that appears, and the program should
@@ -260,8 +248,7 @@ A session is started by opening PPA4C.jar, in this case by
 double-clicking PPA4C.jar in the file explorer where it had been
 downloaded. The program appears, displaying the title window.
 
-![](um-media/image3.png){width="3.6770833333333335in"
-height="2.5729166666666665in"}
+![](um-media/image3.png)
 
 PPA4C.jar being opened from file explorer
 
@@ -271,17 +258,17 @@ reside in categories, which appear as directories (folders). The user
 chooses a topic by clicking the name of the topic in the tree. The
 right-hand side of the screen updates to show the topic.
 
-![](um-media/image4.png){width="5.0in" height="2.8125in"}
+![](um-media/image4.png)
 
 *Title screen when PPA4C opens*
 
 *Once the *
 
-![](um-media/image5.png){width="5.0in" height="2.8125in"}
+![](um-media/image5.png)
 
 *Example of correctly answering an exercise*
 
-![](um-media/image6.png){width="5.0in" height="2.8125in"}
+![](um-media/image6.png)
 
 *Example of incorrectly answering the exercises*
 
