@@ -1,16 +1,6 @@
 |                                                          |                             |
 |----------------------------------------------------------|-----------------------------|
-| <img src="um-media/image1.tiff" width="242" height="426" /> | Pseudocode                  
-                               
-  Programming                  
-                               
-  Assistant                    
-                               
-  *for* **C**                  
-                               
-  User's Manual   
-                               
-  Initial version: 04/22/15                     |
+| ![](um-media/image1.tiff) | Pseudocode<br>Programming<br>Assistant<br>_for_ **C**<br>User's Manual<br>Initial version: 04/22/15                     |
 
 
 
@@ -117,7 +107,7 @@ PPA4C does not require permanent installation on the user's computer: no install
 
 Note: on recent versions of OS X, a message stating that **“PPA4C.jar” can’t be opened because it is from an unidentified developer** might appear:
 
-<img src="um-media/image2.png" width="531" height="327" />
+![](um-media/image2.png)
 
 To proceed with launching, right-click or control-click on PPA4C.jar and click Open. Click OK on the dialog that appears, and the program should launch.
 
@@ -133,23 +123,23 @@ Sample sessions
 
 A session is started by opening PPA4C.jar, in this case by double-clicking PPA4C.jar in the file explorer where it had been downloaded. The program appears, displaying the title window.
 
-<img src="um-media/image3.png" width="353" height="247" />
+![](um-media/image3.png)
 
 PPA4C.jar being opened from file explorer
 
 The user is then to navigate to the topics list on the left-hand side of the screen. Selectable topics appear as documents, whereas other topics reside in categories, which appear as directories (folders). The user chooses a topic by clicking the name of the topic in the tree. The right-hand side of the screen updates to show the topic.
 
-<img src="um-media/image4.png" width="480" height="270" />
+![](um-media/image4.png)
 
 *Title screen when PPA4C opens*
 
 *Once the *
 
-<img src="um-media/image5.png" width="480" height="270" />
+![](um-media/image5.png)
 
 *Example of correctly answering an exercise*
 
-<img src="um-media/image6.png" width="480" height="270" />
+![](um-media/image6.png)
 
 *Example of incorrectly answering the exercises*
 
